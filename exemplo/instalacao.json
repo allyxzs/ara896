@@ -1,0 +1,170 @@
+{
+  "nome": "Maré de Dentro — instalação para galeria",
+  "data_referencia": "2026-12-16",
+  "sala": {
+    "largura_m": 10,
+    "comprimento_m": 7
+  },
+  "duracao_s": 24,
+  "sensibilidade": 0.65,
+  "teto_db": 80,
+  "escala": {
+    "nome": "pentatônica maior",
+    "raiz_hz": 220.0,
+    "intervalos": [
+      0,
+      2,
+      4,
+      7,
+      9
+    ]
+  },
+  "alto_falantes": [
+    {
+      "nome": "F1",
+      "x": 0.4,
+      "y": 0.4
+    },
+    {
+      "nome": "F2",
+      "x": 9.6,
+      "y": 0.4
+    },
+    {
+      "nome": "F3",
+      "x": 0.4,
+      "y": 6.6
+    },
+    {
+      "nome": "F4",
+      "x": 9.6,
+      "y": 6.6
+    }
+  ],
+  "sensores": [
+    {
+      "nome": "porta",
+      "tipo": "presenca",
+      "x": 5.0,
+      "y": 0.8,
+      "raio_m": 2.6
+    },
+    {
+      "nome": "parede-oeste",
+      "tipo": "distancia",
+      "x": 1.2,
+      "y": 3.5,
+      "raio_m": 3.0
+    },
+    {
+      "nome": "claraboia",
+      "tipo": "luz",
+      "x": 5.0,
+      "y": 3.5,
+      "raio_m": 3.4
+    },
+    {
+      "nome": "escultura",
+      "tipo": "toque",
+      "x": 7.6,
+      "y": 4.6,
+      "raio_m": 1.0
+    },
+    {
+      "nome": "parede-leste",
+      "tipo": "distancia",
+      "x": 8.8,
+      "y": 2.2,
+      "raio_m": 3.0
+    },
+    {
+      "nome": "fundo",
+      "tipo": "presenca",
+      "x": 5.0,
+      "y": 6.2,
+      "raio_m": 2.6
+    }
+  ],
+  "visitantes": [
+    {
+      "nome": "Ana",
+      "trajeto": [
+        [
+          0,
+          5.0,
+          0.4
+        ],
+        [
+          6,
+          3.0,
+          2.6
+        ],
+        [
+          12,
+          5.0,
+          3.6
+        ],
+        [
+          18,
+          7.6,
+          4.6
+        ],
+        [
+          24,
+          5.0,
+          6.0
+        ]
+      ]
+    },
+    {
+      "nome": "Beto",
+      "trajeto": [
+        [
+          0,
+          8.6,
+          1.0
+        ],
+        [
+          8,
+          8.8,
+          2.4
+        ],
+        [
+          16,
+          6.4,
+          5.4
+        ],
+        [
+          24,
+          2.0,
+          6.2
+        ]
+      ]
+    },
+    {
+      "nome": "Cida",
+      "trajeto": [
+        [
+          0,
+          1.4,
+          6.0
+        ],
+        [
+          8,
+          1.2,
+          3.6
+        ],
+        [
+          16,
+          4.2,
+          3.4
+        ],
+        [
+          24,
+          8.8,
+          6.0
+        ]
+      ]
+    }
+  ]
+}
