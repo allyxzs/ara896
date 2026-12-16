@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<rect width="760" height="420" fill="#f4efe6"/>
+<text x="56" y="34" font-family="sans-serif" font-size="19" font-weight="bold" fill="#2b2620">Intensidade da instalação — eventos e nível por segundo</text>
+<text x="56" y="54" font-family="sans-serif" font-size="12" fill="#5c5347">Maré de Dentro — instalação para galeria · demo de 24 s · teto de segurança 80 dB</text>
+<line x1="56" y1="362.0" x2="704" y2="362.0" stroke="#ddd2bd"/><text x="48" y="366.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#5c5347">40 dB</text>
+<line x1="56" y1="287.5" x2="704" y2="287.5" stroke="#ddd2bd"/><text x="48" y="291.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#5c5347">50 dB</text>
+<line x1="56" y1="213.0" x2="704" y2="213.0" stroke="#ddd2bd"/><text x="48" y="217.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#5c5347">60 dB</text>
+<line x1="56" y1="138.5" x2="704" y2="138.5" stroke="#ddd2bd"/><text x="48" y="142.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#5c5347">70 dB</text>
+<line x1="56" y1="64.0" x2="704" y2="64.0" stroke="#ddd2bd"/><text x="48" y="68.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#5c5347">80 dB</text>
+<rect x="57.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<text x="69.5" y="380" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#5c5347">0s</text>
+<rect x="84.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<rect x="111.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="138.0" y="198.1" width="25.0" height="163.9" fill="#c9932b" opacity="0.85"/>
+<rect x="165.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<text x="177.5" y="380" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#5c5347">4s</text>
+<rect x="192.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="219.0" y="198.1" width="25.0" height="163.9" fill="#c9932b" opacity="0.85"/>
+<rect x="246.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="273.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<text x="285.5" y="380" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#5c5347">8s</text>
+<rect x="300.0" y="198.1" width="25.0" height="163.9" fill="#c9932b" opacity="0.85"/>
+<rect x="327.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="354.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<rect x="381.0" y="198.1" width="25.0" height="163.9" fill="#c9932b" opacity="0.85"/>
+<text x="393.5" y="380" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#5c5347">12s</text>
+<rect x="408.0" y="362.0" width="25.0" height="0.0" fill="#c9932b" opacity="0.85"/>
+<rect x="435.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="462.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="489.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<text x="501.5" y="380" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#5c5347">16s</text>
+<rect x="516.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<rect x="543.0" y="252.7" width="25.0" height="109.3" fill="#c9932b" opacity="0.85"/>
+<rect x="570.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="597.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<text x="609.5" y="380" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#5c5347">20s</text>
+<rect x="624.0" y="362.0" width="25.0" height="0.0" fill="#c9932b" opacity="0.85"/>
+<rect x="651.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<rect x="678.0" y="307.4" width="25.0" height="54.6" fill="#c9932b" opacity="0.85"/>
+<polyline points="69.5,88.6 96.5,89.3 123.5,143.0 150.5,91.6 177.5,94.5 204.5,145.2 231.5,97.5 258.5,104.2 285.5,148.2 312.5,128.8 339.5,160.1 366.5,178.0 393.5,144.5 447.5,251.0 474.5,231.6 501.5,146.0 528.5,222.7 555.5,135.5 582.5,204.1 609.5,204.8 663.5,231.6 690.5,206.3" fill="none" stroke="#b3543f" stroke-width="2.5"/>
+<circle cx="69.5" cy="88.6" r="3.2" fill="#b3543f"/>
+<circle cx="96.5" cy="89.3" r="3.2" fill="#b3543f"/>
+<circle cx="123.5" cy="143.0" r="3.2" fill="#b3543f"/>
+<circle cx="150.5" cy="91.6" r="3.2" fill="#b3543f"/>
+<circle cx="177.5" cy="94.5" r="3.2" fill="#b3543f"/>
+<circle cx="204.5" cy="145.2" r="3.2" fill="#b3543f"/>
+<circle cx="231.5" cy="97.5" r="3.2" fill="#b3543f"/>
+<circle cx="258.5" cy="104.2" r="3.2" fill="#b3543f"/>
+<circle cx="285.5" cy="148.2" r="3.2" fill="#b3543f"/>
+<circle cx="312.5" cy="128.8" r="3.2" fill="#b3543f"/>
+<circle cx="339.5" cy="160.1" r="3.2" fill="#b3543f"/>
+<circle cx="366.5" cy="178.0" r="3.2" fill="#b3543f"/>
+<circle cx="393.5" cy="144.5" r="3.2" fill="#b3543f"/>
+<circle cx="447.5" cy="251.0" r="3.2" fill="#b3543f"/>
+<circle cx="474.5" cy="231.6" r="3.2" fill="#b3543f"/>
+<circle cx="501.5" cy="146.0" r="3.2" fill="#b3543f"/>
+<circle cx="528.5" cy="222.7" r="3.2" fill="#b3543f"/>
+<circle cx="555.5" cy="135.5" r="3.2" fill="#b3543f"/>
+<circle cx="582.5" cy="204.1" r="3.2" fill="#b3543f"/>
+<circle cx="609.5" cy="204.8" r="3.2" fill="#b3543f"/>
+<circle cx="663.5" cy="231.6" r="3.2" fill="#b3543f"/>
+<circle cx="690.5" cy="206.3" r="3.2" fill="#b3543f"/>
+<line x1="56" y1="64.0" x2="704" y2="64.0" stroke="#b3543f" stroke-dasharray="6 4"/><text x="704" y="58.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#b3543f">teto 80 dB</text>
+<line x1="56" y1="362" x2="704" y2="362" stroke="#2b2620" stroke-width="2"/><text x="56" y="408" font-family="sans-serif" font-size="12" fill="#5c5347">barras douradas: eventos/s · linha terracota: nível máximo estimado (dB) · 37 eventos no total</text>
+</svg>
